@@ -124,6 +124,9 @@ MENU = [
     ("Yeni Rakı Yeni Seri", rakı("1.250 TL", "2.500 TL", "3.250 TL", "3.750 TL", "4.250 TL")),
     ("Beylerbeyi Göbek", rakı("1.500 TL", "2.750 TL", "3.500 TL", "4.300 TL", "5.000 TL")),
     ("Tekirdağ Göbek", rakı("1.500 TL", "2.750 TL", "3.500 TL", "4.300 TL", "5.000 TL")),
+    ("Saki Mor Üzüm", [("35 cl", "2.600 TL"), ("70 cl", "4.000 TL"), ("100 cl", "4.500 TL")]),
+    ("Saki Gold Göbek", [("50 cl", "3.250 TL")]),
+    ("Saki Siyah Üzüm", [("20 cl", "1.500 TL")]),
     ("Tek", "350 TL"),
     ("Duble", "550 TL"),
   ]),
@@ -137,6 +140,7 @@ MENU = [
     ("Yedi Bilgeler Anaxagoras", "5.250 TL"),
     ("Kayra Allure", "2.250 TL", "2019"),
     ("Cielo Sauvignon", "2.250 TL"),
+    ("İdol Ugni Blanc", "2.000 TL", "2025"),
     ("Cielo Kadeh", "600 TL"),
   ]),
   ("blush", "BLUSH", None, None, [
